@@ -9,15 +9,30 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <ImageView
+        android:id="@+id/backdropImageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop" />
+
+    <View
+        android:id="@+id/backdropScrimView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/now_playing_backdrop_scrim" />
+
     <com.google.android.material.appbar.AppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
         android:fitsSystemWindows="true">
 
         <com.google.android.material.appbar.MaterialToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
             app:navigationIcon="@drawable/ic_keyboard_arrow_down"
             app:navigationIconTint="?attr/colorOnSurface"
             app:titleCentered="true"
@@ -64,9 +79,10 @@
                 style="?attr/materialCardViewFilledStyle"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="40dp"
+                android:layout_marginHorizontal="28dp"
                 android:layout_marginBottom="16dp"
-                app:cardCornerRadius="16dp"
+                app:cardCornerRadius="28dp"
+                app:cardElevation="0dp"
                 app:layout_constraintBottom_toTopOf="@+id/labelsLinearLayout"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -107,7 +123,7 @@
                 layout="@layout/now_playing_labels"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="40dp"
+                android:layout_marginHorizontal="28dp"
                 android:layout_marginBottom="20dp"
                 app:layout_constraintBottom_toTopOf="@+id/progressSliderLinearLayout"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -131,7 +147,7 @@
                 layout="@layout/now_playing_media_controls"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="22dp"
+                android:layout_marginHorizontal="20dp"
                 android:layout_marginBottom="24dp"
                 app:layout_constraintBottom_toTopOf="@+id/bottomBarMaterialCardView"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -142,7 +158,7 @@
             <include
                 android:id="@+id/bottomBarMaterialCardView"
                 layout="@layout/now_playing_bottom_bar"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginHorizontal="24dp"
                 android:layout_marginBottom="24dp"

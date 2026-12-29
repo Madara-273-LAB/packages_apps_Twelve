@@ -29,6 +29,8 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.media3.common.Player
 import androidx.navigation.fragment.findNavController
+import coil3.asDrawable
+import coil3.request.transformations
 import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.card.MaterialCardView
@@ -50,6 +52,7 @@ import org.lineageos.twelve.models.OutputConfiguration
 import org.lineageos.twelve.models.PlaybackState
 import org.lineageos.twelve.models.RepeatMode
 import org.lineageos.twelve.models.Result
+import org.lineageos.twelve.ui.coil.BackdropTransformation
 import org.lineageos.twelve.ui.visualizer.VisualizerNVDataSource
 import org.lineageos.twelve.utils.PermissionsChecker
 import org.lineageos.twelve.utils.PermissionsUtils
@@ -67,11 +70,13 @@ class NowPlayingFragment : Fragment(R.layout.fragment_now_playing) {
 
     // Views
     private val albumArtConstraintLayout by getViewProperty<ConstraintLayout?>(R.id.albumArtConstraintLayout)
+    private val albumArtMaterialCardView by getViewProperty<MaterialCardView>(R.id.albumArtMaterialCardView)
     private val albumArtImageView by getViewProperty<ImageView>(R.id.albumArtImageView)
     private val albumTitleTextView by getViewProperty<TextView>(R.id.albumTitleTextView)
     private val audioInformationMaterialButton by getViewProperty<MaterialButton>(R.id.audioInformationMaterialButton)
     private val audioTitleTextView by getViewProperty<TextView>(R.id.audioTitleTextView)
     private val artistNameTextView by getViewProperty<TextView>(R.id.artistNameTextView)
+    private val backdropImageView by getViewProperty<ImageView>(R.id.backdropImageView)
     private val currentLyricsTextView by getViewProperty<TextView>(R.id.currentLyricsTextView)
     private val currentTimestampTextView by getViewProperty<TextView>(R.id.currentTimestampTextView)
     private val durationTimestampTextView by getViewProperty<TextView>(R.id.durationTimestampTextView)
@@ -291,6 +296,13 @@ class NowPlayingFragment : Fragment(R.layout.fragment_now_playing) {
                                 false -> R.drawable.ic_play_arrow
                             }
                         )
+
+                        val coverScale = if (isPlaying) 1f else PAUSED_COVER_SCALE
+                        albumArtMaterialCardView.animate()
+                            .scaleX(coverScale)
+                            .scaleY(coverScale)
+                            .setDuration(COVER_SCALE_DURATION_MS)
+                            .start()
                     }
                 }
 
@@ -373,6 +385,20 @@ class NowPlayingFragment : Fragment(R.layout.fragment_now_playing) {
                                     it.data,
                                     placeholder = R.drawable.ic_music_note,
                                 )
+
+                                // The old backdrop stays until the new one is ready
+                                backdropImageView.loadThumbnail(it.data) {
+                                    size(BACKDROP_SIZE_PX)
+                                    transformations(BackdropTransformation)
+                                    target(
+                                        onError = { backdropImageView.setImageDrawable(null) },
+                                        onSuccess = { image ->
+                                            backdropImageView.setImageDrawable(
+                                                image.asDrawable(resources)
+                                            )
+                                        },
+                                    )
+                                }
                             }
 
                             is Result.Failure -> {
@@ -618,6 +644,10 @@ class NowPlayingFragment : Fragment(R.layout.fragment_now_playing) {
 
     companion object {
         private val LOG_TAG = NowPlayingFragment::class.simpleName!!
+
+        private const val BACKDROP_SIZE_PX = 128
+        private const val PAUSED_COVER_SCALE = 0.9f
+        private const val COVER_SCALE_DURATION_MS = 300L
 
         private val decimalFormatSymbols = DecimalFormatSymbols(Locale.ROOT)
 

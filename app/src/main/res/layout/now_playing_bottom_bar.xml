@@ -9,49 +9,56 @@
     style="?attr/materialCardViewFilledStyle"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    app:cardBackgroundColor="?attr/colorSecondaryContainer"
-    app:cardCornerRadius="12dp">
+    app:cardBackgroundColor="@color/now_playing_panel"
+    app:cardCornerRadius="28dp">
 
     <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content">
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="4dp">
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/playbackSpeedMaterialButton"
             style="@style/Theme.Twelve.NowPlayingFragment.BottomBarButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
             android:tooltipText="@string/playback_speed"
             tools:text="1×" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/audioInformationMaterialButton"
             style="@style/Theme.Twelve.NowPlayingFragment.BottomBarButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
             android:tooltipText="@string/audio_information"
             app:icon="@drawable/ic_info" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/equalizerMaterialButton"
             style="@style/Theme.Twelve.NowPlayingFragment.BottomBarButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
             android:tooltipText="@string/audio_effects"
             app:icon="@drawable/ic_audiofx" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/visualizerMaterialButton"
             style="@style/Theme.Twelve.NowPlayingFragment.BottomBarButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
             android:tooltipText="@string/visualizer"
             app:icon="@drawable/ic_graphic_eq" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/queueMaterialButton"
             style="@style/Theme.Twelve.NowPlayingFragment.BottomBarButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
             android:tooltipText="@string/queue"
             app:icon="@drawable/ic_queue_play_next" />
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/isFavoriteMaterialButton"
-            style="@style/Theme.Twelve.NowPlayingFragment.BottomBarButton"
-            android:tooltipText="@string/add_to_favorites"
-            android:visibility="gone"
-            app:icon="@drawable/ic_heart_unfilled" />
 
     </LinearLayout>
 
