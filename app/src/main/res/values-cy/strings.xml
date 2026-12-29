@@ -24,4 +24,5 @@
     <string name="library_item_albums">Casgliadau</string>
     <string name="library_item_artists">Artistiaid</string>
     <string name="add_to_favorites">Ychwanegu i ffefrynnau</string>
+    <string name="main_fragment_section_songs">Caneuon</string>
 </resources>

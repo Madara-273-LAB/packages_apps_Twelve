@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Berechtigungen vom Nutzer nicht erteilt.</string>
     <string name="visualizer_permissions_toast">Für die Visualisierung ist die Berechtigung zur Audioaufnahme erforderlich.</string>
     <string name="main_fragment_section_activity">Aktivität</string>
+    <string name="main_fragment_section_songs">Titel</string>
     <string name="main_fragment_section_search">Suche</string>
     <string name="main_fragment_section_library">Bibliothek</string>
     <string name="play_random_songs">Zufällige Titel abspielen</string>

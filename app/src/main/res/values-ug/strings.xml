@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">ئىشلەتكۈچى ئىجازەت بەرمىگەن.</string>
     <string name="visualizer_permissions_toast">كۆرۈنۈشچانلىققا ئۈنگە ئېلىش ئىجازىتى كېرەك.</string>
     <string name="main_fragment_section_activity">پائالىيەت</string>
+    <string name="main_fragment_section_songs">ناخشىلار</string>
     <string name="main_fragment_section_search">ئىزدە</string>
     <string name="main_fragment_section_library">ئامبار</string>
     <string name="play_random_songs">ئىختىيارى ناخشا ياڭرات</string>

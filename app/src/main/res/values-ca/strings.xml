@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Permisos no concedits per l\'usuari.</string>
     <string name="visualizer_permissions_toast">Cal el permís d\'enregistrament d\'àudio per al visualitzador.</string>
     <string name="main_fragment_section_activity">Activitat</string>
+    <string name="main_fragment_section_songs">Cançons</string>
     <string name="main_fragment_section_search">Cerca</string>
     <string name="main_fragment_section_library">Biblioteca</string>
     <string name="play_random_songs">Reprodueix cançons aleatòries</string>

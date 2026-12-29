@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">S\'utente no at donadu permissos.</string>
     <string name="visualizer_permissions_toast">Serbit su permissu de registratzione de àudio pro su visualizadore.</string>
     <string name="main_fragment_section_activity">Atividade</string>
+    <string name="main_fragment_section_songs">Cantzones</string>
     <string name="main_fragment_section_search">Chirca</string>
     <string name="main_fragment_section_library">Biblioteca</string>
     <string name="play_random_songs">Riprodui cantzones in aleatòriu</string>

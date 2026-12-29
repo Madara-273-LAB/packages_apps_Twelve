@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">用户没有授予权限。</string>
     <string name="visualizer_permissions_toast">可视化需要录音权限</string>
     <string name="main_fragment_section_activity">活动</string>
+    <string name="main_fragment_section_songs">歌曲</string>
     <string name="main_fragment_section_search">搜索</string>
     <string name="main_fragment_section_library">库</string>
     <string name="play_random_songs">随机播放歌曲</string>

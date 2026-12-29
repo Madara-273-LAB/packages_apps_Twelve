@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Permisiuni care nu sunt acordate de utilizator.</string>
     <string name="visualizer_permissions_toast">Pentru vizualizator este necesară permisiunea de înregistrare audio.</string>
     <string name="main_fragment_section_activity">Activitate</string>
+    <string name="main_fragment_section_songs">Melodii</string>
     <string name="main_fragment_section_search">Căutare</string>
     <string name="main_fragment_section_library">Bibliotecă</string>
     <string name="play_random_songs">Redă melodii aleatoare</string>

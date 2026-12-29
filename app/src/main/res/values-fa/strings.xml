@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">مجوز توسط کاربر داده نشد.</string>
     <string name="visualizer_permissions_toast">مجوز ضبط صدا برای بصری ساز مورد نیاز است.</string>
     <string name="main_fragment_section_activity">فعالیت</string>
+    <string name="main_fragment_section_songs">آهنگ‌ها</string>
     <string name="main_fragment_section_search">جستجو</string>
     <string name="main_fragment_section_library">کتابخانه</string>
     <string name="play_random_songs">پخش آهنگ‌های تصادفی</string>

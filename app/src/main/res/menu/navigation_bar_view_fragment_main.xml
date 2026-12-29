@@ -7,9 +7,9 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <item
-        android:id="@+id/activityFragment"
-        android:icon="@drawable/ic_home"
-        android:title="@string/main_fragment_section_activity"
+        android:id="@+id/songsFragment"
+        android:icon="@drawable/ic_music_note"
+        android:title="@string/main_fragment_section_songs"
         app:tint="?attr/colorOnSurface" />
 
     <item

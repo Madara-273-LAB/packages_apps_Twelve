@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">権限がユーザーによって許可されていません。</string>
     <string name="visualizer_permissions_toast">ビジュアライザーには音声録音の権限が必要です。</string>
     <string name="main_fragment_section_activity">アクティビティ</string>
+    <string name="main_fragment_section_songs">曲</string>
     <string name="main_fragment_section_search">検索</string>
     <string name="main_fragment_section_library">ライブラリ</string>
     <string name="play_random_songs">ランダムな曲を再生</string>

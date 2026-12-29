@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Machtigingen niet toegekend door de gebruiker.</string>
     <string name="visualizer_permissions_toast">Toestemming voor audio-opname is vereist voor de visualizer.</string>
     <string name="main_fragment_section_activity">Activiteit</string>
+    <string name="main_fragment_section_songs">Nummers</string>
     <string name="main_fragment_section_search">Zoek</string>
     <string name="main_fragment_section_library">Bibliotheek</string>
     <string name="search_hint">Zoek</string>

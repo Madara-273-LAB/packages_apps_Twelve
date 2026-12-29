@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Autorizzazioni non concesse dall\'utente.</string>
     <string name="visualizer_permissions_toast">Per il visualizzatore è richiesta l\'autorizzazione a registrare l\'audio.</string>
     <string name="main_fragment_section_activity">Attività</string>
+    <string name="main_fragment_section_songs">Brani</string>
     <string name="main_fragment_section_search">Cerca</string>
     <string name="main_fragment_section_library">Libreria</string>
     <string name="play_random_songs">Riproduci brani casuali</string>

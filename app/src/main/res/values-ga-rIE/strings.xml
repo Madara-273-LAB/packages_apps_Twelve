@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Ceadanna nár bhronn an t-úsáideoir.</string>
     <string name="visualizer_permissions_toast">Teastaíonn cead taifeadta fuaime don léiritheoir.</string>
     <string name="main_fragment_section_activity">Gníomhaíocht</string>
+    <string name="main_fragment_section_songs">Amhráin</string>
     <string name="main_fragment_section_search">Cuardach</string>
     <string name="main_fragment_section_library">Leabharlann</string>
     <string name="play_random_songs">Seinn amhráin randamacha</string>

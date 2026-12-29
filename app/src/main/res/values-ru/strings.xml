@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Разрешения не предоставлены пользователем.</string>
     <string name="visualizer_permissions_toast">Для визуализации требуется разрешение на запись звука.</string>
     <string name="main_fragment_section_activity">Действия</string>
+    <string name="main_fragment_section_songs">Песни</string>
     <string name="main_fragment_section_search">Поиск</string>
     <string name="main_fragment_section_library">Библиотека</string>
     <string name="play_random_songs">Проигрывать в случайном порядке</string>

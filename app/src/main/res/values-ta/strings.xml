@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">பயனர் இசைவு இலது.</string>
     <string name="visualizer_permissions_toast">ஒளிவடிவிற்குக் கேட்கும் இசைவு தேவை.</string>
     <string name="main_fragment_section_activity">செயற்பாடு</string>
+    <string name="main_fragment_section_songs">பாடல்கள்</string>
     <string name="main_fragment_section_search">தேடல்</string>
     <string name="main_fragment_section_library">ஒலியகம்</string>
     <string name="play_random_songs">இயைபிலா இயக்கம்</string>

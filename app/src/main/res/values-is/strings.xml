@@ -7,6 +7,7 @@
     <string name="app_name">Tónlist</string>
     <string name="app_permissions_toast">Heimildir ekki veittar af notandanum.</string>
     <string name="main_fragment_section_activity">Virkni</string>
+    <string name="main_fragment_section_songs">Lög</string>
     <string name="main_fragment_section_search">Leita</string>
     <string name="main_fragment_section_library">Safn</string>
     <string name="library_fragment_menu_albums">Hljómplötur</string>

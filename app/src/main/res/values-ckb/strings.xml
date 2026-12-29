@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">ڕێپێدانەکان لەلایەن بەکارهێنەرەوە نەدراون.</string>
     <string name="visualizer_permissions_toast">ڕێپێدانی تۆمارکردنی دەنگ پێویستە بۆ بینراوکار (Visualizer).</string>
     <string name="main_fragment_section_activity">چالاکی</string>
+    <string name="main_fragment_section_songs">گۆرانییەکان</string>
     <string name="main_fragment_section_search">گەڕان</string>
     <string name="main_fragment_section_library">کتێبخانە</string>
     <string name="play_random_songs">لێدانی گۆرانییەکان بە هەڕەمەکی</string>

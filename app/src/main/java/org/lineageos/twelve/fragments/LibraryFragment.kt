@@ -56,9 +56,10 @@ class LibraryFragment : Fragment(R.layout.fragment_library) {
             override fun getItemCount() = Menus.entries.size
             override fun createFragment(position: Int) = Menus.entries[position].fragment()
         }
+        viewPager2.isUserInputEnabled = false
         viewPager2.offscreenPageLimit = Menus.entries.size
 
-        TabLayoutMediator(tabLayout, viewPager2) { tab, position ->
+        TabLayoutMediator(tabLayout, viewPager2, true, false) { tab, position ->
             val menu = Menus.entries[position]
 
             tab.setText(menu.titleStringResId)

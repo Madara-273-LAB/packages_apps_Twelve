@@ -12,6 +12,7 @@
 
     <!-- Main fragment sections -->
     <string name="main_fragment_section_activity">Activity</string>
+    <string name="main_fragment_section_songs">Songs</string>
     <string name="main_fragment_section_search">Search</string>
     <string name="main_fragment_section_library">Library</string>
 

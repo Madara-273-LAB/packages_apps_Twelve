@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Brukaren gav ikkje løyve.</string>
     <string name="visualizer_permissions_toast">Det trengst løyve til lydopptak for å bruka visualiseringa.</string>
     <string name="main_fragment_section_activity">Hendingar</string>
+    <string name="main_fragment_section_songs">Songar</string>
     <string name="main_fragment_section_search">Søk</string>
     <string name="main_fragment_section_library">Bibliotek</string>
     <string name="play_random_songs">Spel tilfeldige songar</string>

@@ -7,6 +7,7 @@
     <string name="app_name">Musik</string>
     <string name="app_permissions_toast">Izin tidak diberikan oleh pengguna</string>
     <string name="main_fragment_section_activity">Aktivitas</string>
+    <string name="main_fragment_section_songs">Lagu</string>
     <string name="main_fragment_section_search">Telusuri</string>
     <string name="main_fragment_section_library">Pustaka</string>
     <string name="play_random_songs">Putar lagu acak</string>

@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">L\'utent nol à concedût i permès.</string>
     <string name="visualizer_permissions_toast">Al è necessari il permès di regjistrazion audio pal visualizadôr.</string>
     <string name="main_fragment_section_activity">Ativitâts</string>
+    <string name="main_fragment_section_songs">Cjançons</string>
     <string name="main_fragment_section_search">Ricercje</string>
     <string name="main_fragment_section_library">Librarie</string>
     <string name="search_hint">Cîr…</string>

@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Τα δικαιώματα δε χορηγήθηκαν από το χρήστη.</string>
     <string name="visualizer_permissions_toast">Απαιτούνται δικαιώματα εγγραφής ήχου για τον οπτικοποιητή.</string>
     <string name="main_fragment_section_activity">Δραστηριότητα</string>
+    <string name="main_fragment_section_songs">Τραγούδια</string>
     <string name="main_fragment_section_search">Αναζήτηση</string>
     <string name="main_fragment_section_library">Βιβλιοθήκη</string>
     <string name="play_random_songs">Αναπαραγωγή τυχαίων τραγουδιών</string>

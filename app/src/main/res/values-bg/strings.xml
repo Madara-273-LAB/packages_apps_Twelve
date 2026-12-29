@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Потребителят не е дал позволения на приложението</string>
     <string name="visualizer_permissions_toast">Визуализаторът има нужда от позволение за записване на аудио</string>
     <string name="main_fragment_section_activity">Активност</string>
+    <string name="main_fragment_section_songs">Песни</string>
     <string name="main_fragment_section_search">Търсене</string>
     <string name="main_fragment_section_library">Библиотека</string>
     <string name="play_random_songs">Изпълни случайни песни</string>

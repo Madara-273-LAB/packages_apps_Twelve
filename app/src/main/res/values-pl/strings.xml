@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Uprawnienia nie zostały przyznane przez użytkownika.</string>
     <string name="visualizer_permissions_toast">Nagrywanie dźwięku jest wymagane dla wizualizacji.</string>
     <string name="main_fragment_section_activity">Aktywność</string>
+    <string name="main_fragment_section_songs">Utwory</string>
     <string name="main_fragment_section_search">Wyszukaj</string>
     <string name="main_fragment_section_library">Biblioteka</string>
     <string name="play_random_songs">Odtwarzaj losowo utwory</string>

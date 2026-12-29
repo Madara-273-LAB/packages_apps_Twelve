@@ -432,7 +432,7 @@ class MainFragment : Fragment(R.layout.fragment_main) {
         @param:IdRes val menuItemId: Int,
         val createFragment: () -> Fragment,
     ) {
-        ACTIVITY(R.id.activityFragment, ::ActivityFragment),
+        SONGS(R.id.songsFragment, ::SongsFragment),
         LIBRARY(R.id.libraryFragment, ::LibraryFragment),
     }
 

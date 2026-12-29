@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Dovoljenja niso odobrena od uporabnika</string>
     <string name="visualizer_permissions_toast">Dovoljenje za snemanje zvoka je zahtevano za vizualizatorja.</string>
     <string name="main_fragment_section_activity">Dejavnost</string>
+    <string name="main_fragment_section_songs">Skladbe</string>
     <string name="main_fragment_section_search">Iskanje</string>
     <string name="main_fragment_section_library">Knjižnica</string>
     <string name="play_random_songs">Predvajaj naključne skladbe</string>

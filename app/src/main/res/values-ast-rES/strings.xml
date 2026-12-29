@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">L\'usuariu nun concedió los permisos.</string>
     <string name="visualizer_permissions_toast">El permisu pa grabar audiu ye obligatoriu pal visualizador.</string>
     <string name="main_fragment_section_activity">Actividá</string>
+    <string name="main_fragment_section_songs">Canciones</string>
     <string name="main_fragment_section_search">Busca</string>
     <string name="main_fragment_section_library">Biblioteca</string>
     <string name="search_hint">Buscar…</string>

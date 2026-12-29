@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Permissões não foram concedidas pelo usuário.</string>
     <string name="visualizer_permissions_toast">Permissão para gravar áudio é necessária para o visualizador.</string>
     <string name="main_fragment_section_activity">Atividade</string>
+    <string name="main_fragment_section_songs">Músicas</string>
     <string name="main_fragment_section_search">Pesquisar</string>
     <string name="main_fragment_section_library">Fonoteca</string>
     <string name="play_random_songs">Reproduzir músicas aleatórias</string>

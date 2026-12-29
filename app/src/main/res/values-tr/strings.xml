@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Kullanıcı, izinleri vermedi.</string>
     <string name="visualizer_permissions_toast">Görselleştirici için ses kaydetme izni gereklidir.</string>
     <string name="main_fragment_section_activity">Etkinlik</string>
+    <string name="main_fragment_section_songs">Şarkılar</string>
     <string name="main_fragment_section_search">Ara</string>
     <string name="main_fragment_section_library">Kütüphane</string>
     <string name="play_random_songs">Rastgele şarkılar çal</string>

@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Quyền không được cấp bởi người dùng.</string>
     <string name="visualizer_permissions_toast">Trình trực quan hóa cần có quyền Ghi âm.</string>
     <string name="main_fragment_section_activity">Hoạt động</string>
+    <string name="main_fragment_section_songs">Bài hát</string>
     <string name="main_fragment_section_search">Tìm kiếm</string>
     <string name="main_fragment_section_library">Thư viện</string>
     <string name="play_random_songs">Phát các bài hát ngẫu nhiên</string>

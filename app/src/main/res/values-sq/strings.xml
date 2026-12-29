@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Lejet nuk janë dhënë nga përdoruesi.</string>
     <string name="visualizer_permissions_toast">Kërkohet leja e regjistrimit të audios për vizualizuesin.</string>
     <string name="main_fragment_section_activity">Aktiviteti</string>
+    <string name="main_fragment_section_songs">Këngët</string>
     <string name="main_fragment_section_search">Kërko</string>
     <string name="main_fragment_section_library">Libraria</string>
     <string name="play_random_songs">Luaj këngë të rastësishme</string>

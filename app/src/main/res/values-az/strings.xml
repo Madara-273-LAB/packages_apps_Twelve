@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">İstifadəçi izinləri vermədi.</string>
     <string name="visualizer_permissions_toast">Vizuallaşdırıcı üçün səs yazma izni tələb olunur.</string>
     <string name="main_fragment_section_activity">Fəaliyyət</string>
+    <string name="main_fragment_section_songs">Mahnılar</string>
     <string name="main_fragment_section_search">Axtar</string>
     <string name="main_fragment_section_library">Kitabxana</string>
     <string name="play_random_songs">Təsadüfi mahnıları oxut</string>

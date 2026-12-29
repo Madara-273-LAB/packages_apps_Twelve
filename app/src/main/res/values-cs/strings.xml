@@ -8,6 +8,7 @@
     <string name="app_permissions_toast">Oprávnění neudělena uživatelem.</string>
     <string name="visualizer_permissions_toast">Pro vizualizér je vyžadováno oprávnění nahrávat zvuk.</string>
     <string name="main_fragment_section_activity">Aktivita</string>
+    <string name="main_fragment_section_songs">Skladby</string>
     <string name="main_fragment_section_search">Vyhledat</string>
     <string name="main_fragment_section_library">Knihovna</string>
     <string name="search_hint">Vyhledat…</string>
