@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-FileCopyrightText: Project Matrixx
      SPDX-License-Identifier: Apache-2.0
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
@@ -9,7 +9,16 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
     <path
-        android:fillColor="#ffffffff"
-        android:fillType="evenOdd"
-        android:pathData="M45,44V55.515C43.57,54.558 41.85,54 40,54C35.029,54 31,58.029 31,63C31,67.971 35.029,72 40,72C44.971,72 49,67.971 49,63V48C49,45.791 50.791,44 53,44H67C69.209,44 71,45.791 71,48V55.515C69.57,54.558 67.85,54 66,54C61.029,54 57,58.029 57,63C57,67.971 61.029,72 66,72C70.971,72 75,67.971 75,63V44C75,39.582 71.418,36 67,36H53C48.582,36 45,39.582 45,44Z" />
+        android:strokeColor="#FFFFFF"
+        android:pathData="M31,60V56A23,23 0,0 1,77 56V60"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,57H32A3.5,3.5 0,0 1,35.5 60.5V68.5A3.5,3.5 0,0 1,32 72H30A3.5,3.5 0,0 1,26.5 68.5V60.5A3.5,3.5 0,0 1,30 57ZM76,57H78A3.5,3.5 0,0 1,81.5 60.5V68.5A3.5,3.5 0,0 1,78 72H76A3.5,3.5 0,0 1,72.5 68.5V60.5A3.5,3.5 0,0 1,76 57Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:pathData="M44,46V67M49,51.5V67M54,57V67M59,51.5V67M64,46V67"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round" />
 </vector>
